@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nazformation.github.io/the-naz-formation/sitemap.xml
