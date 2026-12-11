@@ -1,24 +1,17 @@
-# NAZ — Official Website
+# NM Naz — Official Website
 
-A responsive personal website for NAZ (Nazmul Mahmud), built with plain HTML, CSS and JavaScript.
+## Files to upload
+Upload these four files to the root of your GitHub repository:
+- `index.html`
+- `style.css`
+- `script.js`
+- `profile.jpg`
 
-## Publish with GitHub Pages
+Keep your existing `admin.html` if you use it.
 
-1. Open the repository: https://github.com/nazformation/the-naz-formation
-2. Upload **the contents of this folder** (not the ZIP file) into the repository's top/root level.
-3. Commit the files to the `main` branch.
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch `main` and folder `/ (root)`, then save.
-7. After GitHub finishes publishing, visit:
-   https://nazformation.github.io/the-naz-formation/
+## Publish updates
+Open the repository, choose **Add file → Upload files**, select the four files above, then commit the changes to `main`. GitHub Pages will publish the update automatically.
 
-## Before publishing
+Website URL: https://nazformation.github.io/the-naz-formation/
 
-- Replace the four `href="#"` social links in `index.html` with your real public profile URLs. Remove any platform you do not use.
-- If you want a public email contact, add an email address you are comfortable displaying.
-- Add a profile photo only when you have selected a photo you want public.
-
-## Google Search
-
-The page includes a basic description, Open Graph metadata and `Person` structured data. After the site is live, add the website property in Google Search Console and request indexing for the homepage. Search visibility can take time; Google does not guarantee a particular ranking or a Knowledge Panel.
+Public name used on the site: **NM Naz**. Your full legal name is not included.
