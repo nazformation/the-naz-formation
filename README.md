@@ -1,24 +1,24 @@
-# THE NAZ FORMATION
+# NAZ — Official Website
 
-A responsive, minimalist personal-brand website starter.
+A responsive personal website for NAZ (Nazmul Mahmud), built with plain HTML, CSS and JavaScript.
 
-## Files
-- `index.html` — public homepage
-- `style.css` — responsive styling
-- `script.js` — mobile navigation and current year
-- `admin.html` — browser-local draft dashboard
+## Publish with GitHub Pages
+
+1. Open the repository: https://github.com/nazformation/the-naz-formation
+2. Upload **the contents of this folder** (not the ZIP file) into the repository's top/root level.
+3. Commit the files to the `main` branch.
+4. In the repository, open **Settings → Pages**.
+5. Under **Build and deployment**, choose **Deploy from a branch**.
+6. Select branch `main` and folder `/ (root)`, then save.
+7. After GitHub finishes publishing, visit:
+   https://nazformation.github.io/the-naz-formation/
 
 ## Before publishing
-1. Replace the sample email address in `index.html`.
-2. Replace Instagram, Facebook and YouTube URLs with your own profile links.
-3. Replace sample portfolio blocks and journal posts with your own work.
-4. The admin page is a local draft tool, not a secure, server-backed CMS. Do not treat it as a private secured admin panel. Drafts are saved only in the current browser and do not publish to the homepage.
 
-## Free hosting with Cloudflare Pages
-1. Create a free account at https://dash.cloudflare.com/
-2. Open **Workers & Pages** → **Create** → **Pages** → **Upload assets**.
-3. Upload the contents of this folder (the files inside it, not the ZIP).
-4. Choose a project name, then deploy.
-5. Cloudflare will provide a free `*.pages.dev` address.
+- Replace the four `href="#"` social links in `index.html` with your real public profile URLs. Remove any platform you do not use.
+- If you want a public email contact, add an email address you are comfortable displaying.
+- Add a profile photo only when you have selected a photo you want public.
 
-You can also publish with Netlify Drop: https://app.netlify.com/drop
+## Google Search
+
+The page includes a basic description, Open Graph metadata and `Person` structured data. After the site is live, add the website property in Google Search Console and request indexing for the homepage. Search visibility can take time; Google does not guarantee a particular ranking or a Knowledge Panel.
